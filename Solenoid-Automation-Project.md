@@ -1,0 +1,1 @@
+The intention of this project is to create the required code for running automated solenoid filters in a closed water system. Automation of the filters require several sequences to run in order. The arduino will also be open to write and read serial communication.
